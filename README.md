@@ -1,19 +1,19 @@
-# Olá! Eu sou a Taciane 👋
+# Olá! Eu sou a Taciane 
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, atualmente construindo minha trajetória na área de tecnologia, com interesse em **Desenvolvimento de Software, Cibersegurança e Back-end**.
 
 Estou sempre buscando aprender novas tecnologias e transformar meus estudos em projetos práticos, desenvolvendo minhas habilidades de programação e resolução de problemas.
 
-## 💻 Tecnologias e conhecimentos
+## Tecnologias e conhecimentos
 
 ### Atualmente estudando
 
+* Python
+* MySQL
+* Git e GitHub
 * HTML5
 * CSS3
 * JavaScript
-* Git e GitHub
-* Python
-* MySQL
 
 ### Tenho interesse em aprender
 
@@ -34,7 +34,7 @@ O projeto apresenta uma interface responsiva e acessível, com páginas voltadas
 
 > Os projetos serão adicionados ou atualizados conforme avanço nos estudos e desenvolvo novas aplicações.
 
-## 🎯 Interesses
+## Interesses
 
 * Desenvolvimento Web
 * Desenvolvimento Front-end ou Back-end
